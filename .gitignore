@@ -1,0 +1,16 @@
+# Jupyter-generated checkpoint copies
+.ipynb_checkpoints/
+**/.ipynb_checkpoints/
+
+# Python bytecode and virtual environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Data files: review and anonymize before choosing to commit
+Solar_Energy_Production.csv/Solar_Energy_Production.csv
+testdata1.csv
+
+# Generated model artifacts (the Extra Trees model is very large)
+model/*.pkl
